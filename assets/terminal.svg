@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-label="Terminal: sueht4m, conta de testes do DevDek. Linguagens principais Rust e Go, tambem Python e TypeScript.">
+<style>text{font:16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}.r{fill:#0d1117;transform-origin:left;animation:abre .9s steps(36) forwards}@keyframes abre{to{transform:scaleX(0)}}.c{animation:pisca 1s steps(1) infinite}@keyframes pisca{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.r{display:none}.c{animation:none}}</style>
+<rect x=".5" y=".5" width="839" height="299" rx="12" fill="#0d1117" stroke="#30363d"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f56"/><circle cx="44" cy="22" r="6" fill="#ffbd2e"/><circle cx="64" cy="22" r="6" fill="#27c93f"/>
+<text x="420" y="27" text-anchor="middle" fill="#8b949e">sueht4m@github: ~</text><path d="M1 44H839" stroke="#30363d"/>
+<text x="28" y="78" xml:space="preserve"><tspan fill="#8b949e">$ </tspan><tspan fill="#7ee787">whoami</tspan></text>
+<rect class="r" x="26" y="61" width="790" height="24" style="animation-delay:0.0s"/>
+<text x="28" y="108" xml:space="preserve"><tspan fill="#8b949e"></tspan><tspan fill="#e6edf3">sueht4m: conta de testes do DevDek</tspan></text>
+<rect class="r" x="26" y="91" width="790" height="24" style="animation-delay:0.8s"/>
+<text x="28" y="138" xml:space="preserve"><tspan fill="#8b949e">$ </tspan><tspan fill="#7ee787">cat stack.toml</tspan></text>
+<rect class="r" x="26" y="121" width="790" height="24" style="animation-delay:1.6s"/>
+<text x="28" y="168" xml:space="preserve"><tspan fill="#8b949e"></tspan><tspan fill="#ffa657">principal = [&quot;Rust&quot;, &quot;Go&quot;]</tspan></text>
+<rect class="r" x="26" y="151" width="790" height="24" style="animation-delay:2.4s"/>
+<text x="28" y="198" xml:space="preserve"><tspan fill="#8b949e"></tspan><tspan fill="#79c0ff">tambem    = [&quot;Python&quot;, &quot;TypeScript&quot;]</tspan></text>
+<rect class="r" x="26" y="181" width="790" height="24" style="animation-delay:3.2s"/>
+<text x="28" y="228" xml:space="preserve"><tspan fill="#8b949e">$ </tspan><tspan fill="#7ee787">ls repos/ | head</tspan></text>
+<rect class="r" x="26" y="211" width="790" height="24" style="animation-delay:4.0s"/>
+<text x="28" y="258" xml:space="preserve"><tspan fill="#8b949e"></tspan><tspan fill="#d2a8ff">devdek-teste-rust-{1..4}  devdek-teste-go-{1..3}</tspan></text>
+<rect class="r" x="26" y="241" width="790" height="24" style="animation-delay:4.8s"/>
+<text x="28" y="288" fill="#8b949e">$ </text><rect class="c" x="48" y="274" width="9" height="18" fill="#e6edf3"/></svg>
