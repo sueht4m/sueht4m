@@ -6,6 +6,12 @@
   <img src="https://skillicons.dev/icons?i=rust,go,py,ts,git,github&theme=dark" alt="Rust, Go, Python, TypeScript, Git e GitHub">
 </p>
 
+### `$ devdek carta sueht4m`
+
+<p align="center">
+  <a href="https://devdek.online"><img src="https://api.devdek.online/api/cards/login:sueht4m/image?w=516" width="340" alt="Carta DevDek de @sueht4m, atualizada direto do jogo"></a>
+</p>
+
 ### `$ cat sobre.md`
 
 Conta de **testes** do [DevDek](https://devdek.online), o jogo em que o perfil do GitHub vira uma carta colecionável.
